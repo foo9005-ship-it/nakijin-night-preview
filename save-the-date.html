@@ -4,113 +4,246 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>今帰仁ナイト IN TOKYO　2027年1月26日（火）代々木八幡 Hachi〇</title>
-<meta name="description" content="沖縄・やんばるの今帰仁（なきじん）村を、東京で「食」と「踊り」で味わう一夜。2027年1月26日（火）17:00〜、代々木八幡 Hachi〇。事前予約制、詳細と予約受付は近日公開。">
-<meta property="og:title" content="今帰仁ナイト IN TOKYO　2027.1.26（火）">
-<meta property="og:description" content="東京で出会う、今帰仁のごちそう。代々木八幡 Hachi〇にて。詳細と予約受付は近日公開。">
+<title>今帰仁ナイト IN TOKYO｜2027.1.26（火）代々木八幡 Hachi〇</title>
+<meta name="description" content="那覇じゃない沖縄が好きな人へ。やんばる・今帰仁（なきじん）村の味と琉球舞踊を、代々木八幡で。2027年1月26日（火）17:00〜。事前予約制、詳細と予約受付は近日公開。">
+<meta property="og:title" content="今帰仁ナイト IN TOKYO｜2027.1.26（火）">
+<meta property="og:description" content="次の沖縄は、北へ。やんばる・今帰仁の一夜を、代々木八幡で。">
 <meta property="og:type" content="website">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;900&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/View_of_Kouri_Island_and_Kouri_Bridge_seen_from_Mount_Oppa_202408.jpg/1280px-View_of_Kouri_Island_and_Kouri_Bridge_seen_from_Mount_Oppa_202408.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
-:root{--main:#1d5a6e;--deep:#143e4c;--accent:#b8492f;--gold:#a88642;--ink:#1f2a33;--muted:#5a6872;--line:#e3e0d8;--bg:#fbfaf7;--surface:#fff;--soft:#e6f0f2}
+:root{
+  --sand:#f6f1e9; --paper:#fffdf9; --ink:#22302c; --muted:#6b756f;
+  --green:#1f4d43; --sea:#2f8a8a; --coral:#c8664a; --line:#e4dccf;
+  --serif:"Shippori Mincho",serif; --sans:"Zen Kaku Gothic New",system-ui,sans-serif; --latin:"Cormorant Garamond",serif;
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.85}
-.wrap{max-width:760px;margin:0 auto;padding:0 16px}
-h1,h2{font-family:"Noto Serif JP",serif;line-height:1.4}
-a{color:var(--main)}
-p{margin:0 0 1em}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:var(--sans);line-height:2;letter-spacing:.04em;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--green)}
+p{margin:0 0 1.2em}
 
-.hero{background:linear-gradient(160deg,#143e4c 0%,#1d5a6e 60%,#2f7a86 100%);color:#fff;text-align:center;padding:60px 16px 68px}
-.hero .stamp{display:inline-block;border:1px solid rgba(255,255,255,.7);border-radius:999px;padding:2px 18px;font-size:.82rem;letter-spacing:.24em;margin:0 0 20px}
-.hero .org{font-size:.85rem;letter-spacing:.14em;opacity:.9;margin:0 0 14px}
-.hero h1{font-weight:900;font-size:clamp(2.1rem,7.5vw,3.4rem);margin:0;letter-spacing:.04em}
-.hero h1 small{display:block;font-size:clamp(1rem,3.4vw,1.4rem);font-weight:600;letter-spacing:.12em;margin-top:8px}
-.hero .lead{font-family:"Noto Serif JP",serif;font-size:1.1rem;margin:22px 0 0;letter-spacing:.1em}
-.date{margin:34px auto 0;max-width:460px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.45);border-radius:14px;padding:18px 16px}
-.date .d{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(1.6rem,6vw,2.2rem);letter-spacing:.04em;line-height:1.3}
-.date .d span{font-size:.6em}
-.date .t{font-size:1.15rem;font-weight:700;margin-top:2px}
-.date .v{margin-top:10px;font-size:1rem}
-.date .v b{font-size:1.15rem}
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,28,.15) 0%,rgba(10,30,28,.05) 35%,rgba(10,30,28,.72) 100%)}
+.hero .top{position:absolute;top:22px;left:0;right:0;z-index:1;display:flex;justify-content:space-between;padding:0 24px;font-family:var(--latin);font-size:1rem;letter-spacing:.24em}
+.hero .inner{position:relative;z-index:1;padding:0 24px 56px;max-width:1080px;margin:0 auto;width:100%}
+.hero .eyebrow{font-family:var(--serif);font-size:clamp(.95rem,2.4vw,1.1rem);letter-spacing:.2em;margin:0 0 14px}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.6rem,9vw,5.4rem);line-height:1.15;margin:0;letter-spacing:.06em}
+.hero h1 span{display:block;font-family:var(--latin);font-weight:500;font-style:italic;font-size:.42em;letter-spacing:.18em;margin-top:6px}
+.hero .when{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.5)}
+.hero .when b{font-family:var(--latin);font-weight:600;font-size:clamp(1.9rem,6vw,2.8rem);letter-spacing:.06em}
+.hero .when small{font-size:.95rem}
+.hero .scroll{position:absolute;right:24px;bottom:56px;z-index:1;writing-mode:vertical-rl;font-family:var(--latin);letter-spacing:.3em;font-size:.8rem;opacity:.85}
+@media (max-width:640px){.hero .scroll{display:none}.hero .top{font-size:.78rem;white-space:nowrap;padding:0 18px}.hero .top span:last-child{display:none}}
 
-h2{font-size:1.3rem;margin:52px 0 16px;text-align:center;color:var(--deep)}
-h2::after{content:"";display:block;width:48px;height:3px;background:var(--gold);margin:10px auto 0}
+/* ---------- common ---------- */
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.label{font-family:var(--latin);font-style:italic;color:var(--coral);font-size:1.05rem;letter-spacing:.2em;margin:0 0 10px}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.6rem,4.4vw,2.3rem);line-height:1.55;margin:0 0 28px;letter-spacing:.08em}
 
-.plan{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.plan li{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:18px 16px;text-align:center}
-.plan i{font-style:normal;font-size:2.2rem;display:block}
-.plan b{display:block;color:var(--deep);margin:4px 0}
-.plan span{font-size:.88rem;color:var(--muted);line-height:1.7;display:block}
-.small{text-align:center;font-size:.85rem;color:var(--muted)}
+/* ---------- message ---------- */
+.msg{text-align:center}
+.msg h2{margin-bottom:36px}
+.msg p{font-family:var(--serif);font-size:clamp(1rem,2.6vw,1.12rem);line-height:2.4}
+.msg .sign{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin-top:30px}
 
-.info{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.info dl{margin:0;display:grid;grid-template-columns:7em 1fr}
-.info dt{background:var(--gold);color:#fff;font-weight:700;padding:14px 16px;border-bottom:1px solid #fff}
-.info dd{margin:0;padding:14px 18px;border-bottom:1px solid var(--line)}
-.info dd small{display:block;color:var(--muted);font-size:.85rem;line-height:1.6}
+/* ---------- place ---------- */
+.place{background:var(--paper)}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:stretch}
+.grid figure{margin:0;position:relative;overflow:hidden;border-radius:4px;background:#ddd}
+.grid figure img{width:100%;height:100%;object-fit:cover;min-height:260px;transition:transform 1.2s ease}
+.grid figure:hover img{transform:scale(1.03)}
+.grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;color:#fff;font-size:.85rem;line-height:1.7;background:linear-gradient(180deg,transparent,rgba(0,0,0,.55))}
+.grid figcaption b{display:block;font-family:var(--serif);font-size:1.15rem;letter-spacing:.1em}
+.grid .tall{grid-row:span 2}
+.place .lead{max-width:640px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}.grid .tall{grid-row:auto}}
 
-.about{background:var(--soft);border-radius:14px;padding:26px 24px;margin-top:52px}
-.about h2{margin-top:0}
+/* ---------- night ---------- */
+.night .items{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:12px}
+.item .ph{aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:#e9e2d6}
+.item .ph img{width:100%;height:100%;object-fit:cover}
+.item .num{font-family:var(--latin);color:var(--coral);font-size:1.1rem;letter-spacing:.2em;margin:18px 0 2px}
+.item h3{font-family:var(--serif);font-size:1.25rem;letter-spacing:.1em;margin:0 0 8px}
+.item p{font-size:.92rem;color:var(--muted);line-height:1.9;margin:0}
+.night .items{grid-template-columns:repeat(3,minmax(0,1fr))}
+.item .ph.dance{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at 50% 38%,#d9744f 0,#a63f2c 55%,#6e2420 100%);color:#fff}
+.dance .k{font-family:var(--serif);font-size:3.4rem;font-weight:800;line-height:1.3;letter-spacing:.14em}
+.dance small{font-family:var(--latin);font-style:italic;letter-spacing:.2em;margin-top:14px;opacity:.9}
+.note{font-size:.85rem;color:var(--muted);margin-top:28px}
+@media (max-width:760px){.night .items{grid-template-columns:1fr 1fr}.night .items .item:first-child{grid-column:span 2}.night .items .item:first-child .ph{aspect-ratio:16/10}}
+@media (max-width:480px){.night .items{grid-template-columns:1fr}.night .items .item:first-child{grid-column:auto}.item .ph{aspect-ratio:16/11}}
 
-.soon{background:var(--deep);color:#fff;border-radius:14px;padding:30px 24px;text-align:center;margin-top:52px}
-.soon h2{color:#fff;margin-top:0}
-.soon p{margin:0 0 .6em}
+/* ---------- for you ---------- */
+.foryou{background:var(--green);color:#f3efe6}
+.foryou .label{color:#f0b59f}
+.foryou ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.foryou li{padding:18px 0 18px 34px;border-bottom:1px solid rgba(255,255,255,.18);position:relative;font-family:var(--serif);font-size:1.05rem}
+.foryou li::before{content:"";position:absolute;left:4px;top:30px;width:14px;height:1px;background:#f0b59f}
+@media (max-width:760px){.foryou ul{grid-template-columns:1fr}}
 
-footer{margin:52px 0 40px;text-align:center;color:var(--muted);font-size:.82rem;line-height:1.7}
-@media (max-width:560px){.info dl{grid-template-columns:1fr}.info dt{border-bottom:none;padding:8px 16px}.info dd{padding:10px 16px 14px}}
+/* ---------- info ---------- */
+.info{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.info dl{margin:0}
+.info dt{font-family:var(--latin);font-style:italic;color:var(--coral);letter-spacing:.2em;font-size:.95rem}
+.info dd{margin:0 0 26px;font-family:var(--serif);font-size:1.15rem;line-height:1.8}
+.info dd small{display:block;font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.info .big{font-family:var(--latin);font-size:2.4rem;font-weight:600;letter-spacing:.04em;line-height:1.2}
+.soon{background:var(--paper);border:1px solid var(--line);padding:34px 30px;border-radius:4px}
+.soon h3{font-family:var(--serif);font-size:1.3rem;letter-spacing:.08em;margin:0 0 12px}
+.soon p{font-size:.95rem;margin:0 0 .8em}
+.soon .btn{display:inline-block;margin-top:10px;padding:14px 30px;border:1px solid var(--ink);border-radius:999px;font-size:.9rem;letter-spacing:.14em;color:var(--muted);border-color:var(--line)}
+@media (max-width:760px){.info{grid-template-columns:1fr;gap:36px}}
+
+/* ---------- closing ---------- */
+.closing{position:relative;color:#fff;text-align:center;padding:140px 24px;overflow:hidden}
+.closing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.closing::after{content:"";position:absolute;inset:0;background:rgba(15,35,30,.55)}
+.closing p{position:relative;z-index:1;font-family:var(--serif);font-size:clamp(1.4rem,4vw,2rem);letter-spacing:.14em;line-height:1.9;margin:0}
+.closing small{position:relative;z-index:1;display:block;margin-top:22px;font-size:.9rem;letter-spacing:.1em;opacity:.9}
+
+footer{padding:48px 24px 56px;text-align:center;font-size:.8rem;color:var(--muted);line-height:1.9}
+footer .org{font-family:var(--serif);font-size:1rem;color:var(--ink);letter-spacing:.14em;margin-bottom:18px}
+footer .credit{max-width:760px;margin:0 auto;font-size:.72rem;opacity:.85}
+footer .credit a{color:var(--muted)}
 </style>
 </head>
 <body>
 
 <header class="hero">
-  <p class="stamp">SAVE THE DATE</p>
-  <p class="org">沖縄・やんばる　今帰仁（なきじん）村から</p>
-  <h1>今帰仁ナイト<small>IN TOKYO</small></h1>
-  <p class="lead">食べて、つながる。東京で出会う、今帰仁のごちそう。</p>
-  <div class="date">
-    <div class="d">2027.1.26 <span>（火）</span></div>
-    <div class="t">17:00〜</div>
-    <div class="v">会場　<b>代々木八幡 Hachi〇</b></div>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/View_of_Kouri_Island_and_Kouri_Bridge_seen_from_Mount_Oppa_202408.jpg/1920px-View_of_Kouri_Island_and_Kouri_Bridge_seen_from_Mount_Oppa_202408.jpg" alt="今帰仁村の乙羽岳から見た古宇利島と古宇利大橋">
+  <div class="top"><span>SAVE THE DATE</span><span>NAKIJIN · YANBARU</span></div>
+  <div class="inner">
+    <p class="eyebrow">次の沖縄は、北へ。</p>
+    <h1>今帰仁ナイト<span>in Tokyo</span></h1>
+    <div class="when"><b>2027.1.26</b><small>（火）17:00〜　代々木八幡 Hachi〇</small></div>
   </div>
+  <span class="scroll">SCROLL</span>
 </header>
 
-<main class="wrap">
+<main>
 
-<h2>東京で、今帰仁の一夜を</h2>
-<p style="text-align:center">沖縄本島の北部、やんばるの今帰仁村。<br>
-その「食」と「踊り」を、代々木八幡のお店で味わっていただく一夜を開きます。<br>
-「今帰仁っていいところだな」「次は行ってみたい」<br>
-そう思っていただくきっかけを、東京でつくります。</p>
-<p class="small">まずは日にちだけ、手帳に入れておいていただけたら嬉しいです。</p>
-
-<h2>予定していること</h2>
-<ul class="plan">
-  <li><i>🍽️</i><b>今帰仁の味</b><span>今帰仁・やんばるの食材を使った、この日だけの料理とドリンク</span></li>
-  <li><i>💃</i><b>琉球舞踊のライブ</b><span>お店の中、すぐ目の前で舞う琉球舞踊</span></li>
-  <li><i>🎁</i><b>今帰仁のおみやげ</b><span>村の特産品を、お店の一角に並べます</span></li>
-</ul>
-<p class="small" style="margin-top:12px">内容はこれから詰めていきます。決まりしだい、このページでお知らせします。</p>
-
-<h2>開催の概要</h2>
-<div class="info"><dl>
-  <dt>日時</dt><dd><b>2027年1月26日（火）17:00〜</b></dd>
-  <dt>会場</dt><dd><b>代々木八幡 Hachi〇</b><br>東京都渋谷区富ヶ谷1-51-12<small><a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%AF%8C%E3%83%B6%E8%B0%B71-51-12" target="_blank" rel="noopener">地図をひらく（Google マップ）</a></small></dd>
-  <dt>参加</dt><dd><b>事前予約制</b><small>会費・定員・予約の受付は、近日このページでお知らせします</small></dd>
-</dl></div>
-
-<section class="about">
-  <h2>今帰仁ってどんなところ？</h2>
-  <p>沖縄本島の北部、やんばるの入り口にある村です。世界遺産の今帰仁城跡（なきじんじょうあと）、橋を渡って行ける古宇利島（こうりじま）、澄んだ海と、のんびりした集落の風景があります。</p>
-  <p style="margin:0">1月下旬は、今帰仁城跡に冬の桜（寒緋桜）が咲きはじめる季節です。</p>
+<section class="msg">
+  <div class="wrap">
+    <p class="label">Message</p>
+    <h2>那覇じゃない沖縄が、<br>好きなあなたへ。</h2>
+    <p>国際通りもいいけれど、<br>ほんとうは、もう少し北へ行きたい。<br>
+    森と海がすぐそばにある、やんばるの入り口。<br>
+    今帰仁（なきじん）村の味と踊りを、<br>ひと足先に、東京で。</p>
+    <p>仕事帰りに、ひとりでも。<br>次の沖縄旅の話をしに、寄っていってください。</p>
+    <p class="sign">― 今帰仁ナイト実行委員会</p>
+  </div>
 </section>
 
-<section class="soon">
-  <h2>予約の受付は、近日はじめます</h2>
-  <p>料理・ライブ・会費などの詳細と、予約の受付を、このページでお知らせします。</p>
-  <p style="opacity:.85;font-size:.9rem;margin:0">このページを、お知り合いにもシェアしていただけたら嬉しいです。</p>
+<section class="place">
+  <div class="wrap">
+    <p class="label">Nakijin</p>
+    <h2>やんばるの入り口、今帰仁。</h2>
+    <p class="lead">沖縄本島の北部、本部半島にある小さな村。世界遺産の今帰仁城跡、橋でつながる古宇利島、その奥にはやんばるの森が広がります。にぎやかな南部とはちがう、静かでのびやかな沖縄です。</p>
+    <div class="grid">
+      <figure class="tall">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Nakijin_Okinawa_Japan_Nakikjin-Castle-05.jpg/1920px-Nakijin_Okinawa_Japan_Nakikjin-Castle-05.jpg" alt="今帰仁城跡の石垣" loading="lazy">
+        <figcaption><b>今帰仁城跡</b>うねるように続く石垣。1月下旬からは、日本でいちばん早い桜（寒緋桜）の季節です。</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Kouri_Bridge_%2815130568259%29.jpg/1920px-Kouri_Bridge_%2815130568259%29.jpg" alt="古宇利大橋と海" loading="lazy">
+        <figcaption><b>古宇利島</b>エメラルドの海をまっすぐ渡る橋の先に。</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Subtropical_Forest_of_Yanbaru_National_Park_Okinawa_2018.jpg/1920px-Subtropical_Forest_of_Yanbaru_National_Park_Okinawa_2018.jpg" alt="やんばるの亜熱帯の森" loading="lazy">
+        <figcaption><b>やんばるの森</b>村の先には、世界自然遺産の森。</figcaption>
+      </figure>
+    </div>
+  </div>
 </section>
+
+<section class="night">
+  <div class="wrap">
+    <p class="label">The Night</p>
+    <h2>この夜に、予定していること。</h2>
+    <div class="items">
+      <div class="item">
+        <div class="ph dance"><span class="k">琉<br>舞</span><small>Ryukyu Buyo</small></div>
+        <p class="num">01</p>
+        <h3>目の前で、琉球舞踊</h3>
+        <p>お店の中、手をのばせば届きそうな距離で。ゆっくりとした手の動きに、沖縄の時間が流れます。</p>
+      </div>
+      <div class="item">
+        <div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/%E6%B2%96%E7%B8%84%E7%94%A3%E3%82%82%E3%81%9A%E3%81%8F.jpg/1280px-%E6%B2%96%E7%B8%84%E7%94%A3%E3%82%82%E3%81%9A%E3%81%8F.jpg" alt="沖縄のもずく" loading="lazy"></div>
+        <p class="num">02</p>
+        <h3>今帰仁の味を、一皿に</h3>
+        <p>古宇利島のもずく、村のきのこ、泡盛。やんばるの食材で、この日だけの料理とお酒を。</p>
+      </div>
+      <div class="item">
+        <div class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Kugani_Citrus_depressa.jpg/1280px-Kugani_Citrus_depressa.jpg" alt="シークワーサー" loading="lazy"></div>
+        <p class="num">03</p>
+        <h3>持ち帰れる、今帰仁</h3>
+        <p>村の特産品を、お店の一角に。帰り道に、旅の気分をひとつ。</p>
+      </div>
+    </div>
+    <p class="note">内容はこれから詰めていきます。料理・ライブの詳細は、決まりしだいこのページでお知らせします。写真はイメージです。</p>
+  </div>
+</section>
+
+<section class="foryou">
+  <div class="wrap">
+    <p class="label">For You</p>
+    <h2>こんな方に、来てほしい夜です。</h2>
+    <ul>
+      <li>沖縄には、2〜3年に一度は足を運んでいる</li>
+      <li>次は那覇より、北の静かな沖縄に泊まってみたい</li>
+      <li>旅先では、その土地の人や食べものに会いたい</li>
+      <li>平日の夜、ひとりでも気軽に寄れる場所がほしい</li>
+    </ul>
+  </div>
+</section>
+
+<section class="info-sec">
+  <div class="wrap">
+    <p class="label">Information</p>
+    <h2>開催の概要</h2>
+    <div class="info">
+      <dl>
+        <dt>Date</dt>
+        <dd><span class="big">2027.1.26</span>（火）17:00〜</dd>
+        <dt>Place</dt>
+        <dd>代々木八幡 Hachi〇<small>東京都渋谷区富ヶ谷1-51-12　<a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%AF%8C%E3%83%B6%E8%B0%B71-51-12" target="_blank" rel="noopener">地図</a></small></dd>
+        <dt>Entry</dt>
+        <dd>事前予約制<small>会費・定員は近日お知らせします</small></dd>
+      </dl>
+      <div class="soon">
+        <h3>予約の受付は、近日はじめます。</h3>
+        <p>料理・ライブ・会費などの詳細と、予約の受付を、このページでお知らせします。</p>
+        <p>まずは、手帳に日にちだけ。<br>沖縄好きのお友だちにも、シェアしていただけたら嬉しいです。</p>
+        <span class="btn">予約受付　近日公開</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="closing">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/View_of_Kouri_Island_and_Kouri_Bridge_seen_from_Mount_Oppa_202408.jpg/1920px-View_of_Kouri_Island_and_Kouri_Bridge_seen_from_Mount_Oppa_202408.jpg" alt="" loading="lazy">
+  <p>食べて、つながって、<br>次の旅は、今帰仁へ。</p>
+  <small>2027.1.26 TUE 17:00 — 代々木八幡 Hachi〇</small>
+</div>
 
 </main>
 
-<footer>今帰仁ナイト実行委員会</footer>
+<footer>
+  <p class="org">今帰仁ナイト実行委員会</p>
+  <p class="credit">写真（Wikimedia Commons より）：
+    古宇利島と古宇利大橋（乙羽岳から）… Kugel / <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noopener">CC BY-SA 4.0</a>、
+    今帰仁城跡 … CEphoto, Uwe Aranas / <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ja" target="_blank" rel="noopener">CC BY-SA 3.0</a>、
+    古宇利大橋 … Takuya ASADA / <a href="https://creativecommons.org/licenses/by/2.0/deed.ja" target="_blank" rel="noopener">CC BY 2.0</a>、
+    やんばるの森 … kohei sasabuchi / <a href="https://creativecommons.org/licenses/by/2.0/deed.ja" target="_blank" rel="noopener">CC BY 2.0</a>、
+    もずく … Syced / CC0、
+    シークワーサー … Jpbrigand2 / <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noopener">CC BY-SA 4.0</a>。
+    いずれも元の写真を切り抜いて表示しています。</p>
+</footer>
 </body>
 </html>
