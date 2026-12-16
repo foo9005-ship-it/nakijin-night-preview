@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>今帰仁ナイト東京 参加者募集（試作）</title>
+<title>今帰仁ナイト in Tokyo ご予約受付中</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;900&display=swap" rel="stylesheet">
 <style>
 :root{--main:#1d5a6e;--deep:#143e4c;--accent:#b8492f;--gold:#a88642;--ink:#1f2a33;--muted:#5a6872;--line:#e3e0d8;--bg:#fbfaf7;--surface:#fff;--soft:#e6f0f2;--warn:#fff4c2;--warn-line:#d9a800}
@@ -52,6 +52,9 @@ p{margin:0 0 1em}
 .live{background:linear-gradient(135deg,#7a1f2b,#b8492f);color:#fff;border-radius:16px;padding:30px 24px;margin-top:48px;display:grid;grid-template-columns:1fr 1.2fr;gap:22px;align-items:center}
 .live .ph{aspect-ratio:3/4;background:rgba(255,255,255,.12);border:1px dashed rgba(255,255,255,.6);border-radius:12px;display:grid;place-items:center;align-content:center;text-align:center;font-size:.8rem;line-height:1.4}
 .live .ph i{font-style:normal;font-size:3.4rem;display:block}
+.live .ph.photo{border:none;background:none;overflow:hidden;display:block;position:relative}
+.live .ph.photo .cap{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.5);color:#fff;font-size:.72rem;padding:2px 8px;border-radius:4px}
+.live .ph.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .live .kicker{display:inline-block;background:#fff;color:#7a1f2b;font-weight:700;font-size:.85rem;border-radius:999px;padding:2px 14px;margin:0 0 10px}
 .live h2{color:#fff;text-align:left;margin:0 0 12px;font-size:1.6rem}
 .live h2::after{margin:10px 0 0;background:#ffd9a0}
@@ -63,6 +66,8 @@ p{margin:0 0 1em}
 .shop{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:12px}
 .shop .ph{aspect-ratio:4/3;background:linear-gradient(135deg,#f3e6d6,#e8d5bd);border-radius:12px;display:grid;place-items:center;align-content:center;text-align:center;color:#7a5a3a;font-size:.8rem;line-height:1.4}
 .shop .ph i{font-style:normal;font-size:2.6rem;display:block}
+.shop .ph.photo{display:block;overflow:hidden;background:#ddd}
+.shop .ph.photo img{display:block;width:100%;height:100%;object-fit:cover}
 @media (max-width:560px){.live{grid-template-columns:1fr}.live .ph{aspect-ratio:4/3}}
 
 /* 当日の流れ */
@@ -97,7 +102,7 @@ footer{margin:56px 0 40px;text-align:center;color:var(--muted);font-size:.82rem;
     <span>2027年1月26日（火）18:00〜</span>
     <span>要予約（締め切り 1月15日）</span>
     <span>琉球舞踊の披露あり</span>
-    <span>今帰仁の物産展示・販売</span>
+    <span>今帰仁の食材をシェフのおまかせで</span>
   </div>
   <p style="margin:22px 0 0;font-size:1.05rem">東京・首都圏にお住まいの方、ぜひお越しください。</p>
   <a class="cta" href="#apply">参加を申し込む</a>
@@ -105,7 +110,6 @@ footer{margin:56px 0 40px;text-align:center;color:var(--muted);font-size:.82rem;
 
 <main class="wrap">
 
-<div class="note">【試作・内容は仮です】黄色い印の所は未確定です。名称（「今帰仁ナイト」か「今帰仁フェア」か）・日時・会場・会費・食材は、決まり次第入れ替えます。構成は瀬崎公介さんの「天草応援NIGHT」（9/11の告知投稿）を参考にしましたが、写真・文章は使っていません。</div>
 
 <h2>食べて終わり、ではなく。</h2>
 <p style="text-align:center">今帰仁の食を味わいながら、気軽に交流できる一夜です。<br>
@@ -115,51 +119,42 @@ footer{margin:56px 0 40px;text-align:center;color:var(--muted);font-size:.82rem;
 <p style="text-align:center;font-size:.9rem;color:var(--muted)">この催しは、お知り合いにもシェアしていただけたら嬉しいです。</p>
 
 <section class="live">
-  <div class="ph"><i>💃</i>琉舞の写真<br>（提供予定・サンプル）</div>
+  <div class="ph photo"><img src="img/ryubu_photo_web.jpg" alt="花笠をかぶって踊る琉球舞踊（イメージ）"><span class="cap">写真はイメージです</span></div>
   <div>
     <p class="kicker">この夜の目玉</p>
     <h2>目の前で、琉球舞踊のライブ</h2>
-    <p>この夜のために、琉球舞踊の踊り手が参加します。お店の中、すぐ目の前で舞う姿を楽しめる、特別なひとときです。</p>
+    <p>この夜のために、琉球舞踊の踊り手・<b>幸地香奈子さん</b>が参加します。お店の中、すぐ目の前で舞う姿を楽しめる、特別なひとときです。</p>
     <p class="free">今帰仁の料理とドリンクに、ライブもついて、この会費で。</p>
-    <p style="font-size:.85rem;margin:0"><span class="tbd">【要確認】踊り手のお名前・演目・披露の時刻と回数・会費に含めてよいか</span></p>
   </div>
 </section>
 
 <h2>開催概要</h2>
 <div class="info"><dl>
-  <dt>日時</dt><dd><b>2027年1月26日（火）18:00〜</b><small>終わりの時刻は<span class="tbd">【要確認】</span>。ご予約が必要です</small></dd>
-  <dt>会場</dt><dd><b>代々木八幡 Hachi〇</b><br>東京都渋谷区富ヶ谷1-51-12<small><span class="tbd">【要確認】</span>最寄り駅・アクセス</small></dd>
-  <dt>会費</dt><dd><span class="tbd">【要確認】○,000円</span>（料理＋ドリンク○杯）</dd>
-  <dt>定員</dt><dd><span class="tbd">【要確認】</span>名（先着順）</dd>
-  <dt>主催</dt><dd>今帰仁ナイト実行委員会（仮）　協力：Hachi〇 <span class="tbd">【要確認】お名前・お店の掲載の了解</span></dd>
+  <dt>日時</dt><dd><b>2027年1月26日（火）18:00〜</b><small>ご予約が必要です</small></dd>
+  <dt>会場</dt><dd><b>代々木八幡 Hachi〇</b><br>東京都渋谷区富ヶ谷1-51-12<small>代々木公園駅から歩いて30秒（お店の案内より）　<a href="https://maps.app.goo.gl/QT3ALSLQajtHNdhL8" target="_blank" rel="noopener">地図を開く</a></small></dd>
+  <dt>会費</dt><dd><b>8,000円</b>（税別・2ドリンク付き）<small>当日お店でお支払いください</small></dd>
+  <dt>定員</dt><dd><b>40名ほど</b>（先着順）<small>当日は貸切です</small></dd>
+  <dt>主催</dt><dd>今帰仁ナイト実行委員会（仮）　協力：Hachi〇</dd>
 </dl></div>
 
 <h2>今帰仁の味を、東京で</h2>
-<p style="text-align:center">今帰仁村・やんばるの食材を使った、この日だけの特別メニューです。<br><span class="tbd">【要確認】献立・食材のつくり手はこれから決めます</span></p>
-<div class="foods">
-  <div class="food"><div class="ph"><i>🍋</i>写真サンプル</div><b>シークワーサー</b><span>さわやかな酸味を料理とドリンクに</span></div>
-  <div class="food"><div class="ph"><i>🐐</i>写真サンプル</div><b>ヤギ肉</b><span>沖縄の「ヒージャー」をお店流に</span></div>
-  <div class="food"><div class="ph"><i>🍄</i>写真サンプル</div><b>今帰仁のきのこ</b><span>エリンギ・えのき・クロアワビ茸</span></div>
-  <div class="food"><div class="ph"><i>🌊</i>写真サンプル</div><b>古宇利島のもずく</b><span>橋でつながる島の海から</span></div>
-  <div class="food"><div class="ph"><i>🍶</i>写真サンプル</div><b>今帰仁の泡盛</b><span>村の酒造の泡盛・ヨーグルト酒</span></div>
-</div>
-<p style="text-align:center;font-size:.85rem;color:var(--muted)"><span class="tbd">【要確認】どれを出すかはお店と相談。写真は差し替え。仕入れ先も確認</span></p>
+<p style="text-align:center"><b>今帰仁から届く食材を、シェフのおまかせで。</b><br>何が出るかは、当日のお楽しみ。<br><small style="color:var(--muted)">料理は、会場の Hachi〇 のシェフが今帰仁の食材でつくります。</small></p>
 
 <h2>会場は、代々木八幡の Hachi〇</h2>
-<p style="text-align:center">木のテーブルとカウンターの、肩の力を抜いて過ごせるお店です。<br>おひとりでも、仕事帰りにふらっと立ち寄っても大丈夫です。</p>
+<p style="text-align:center">木のテーブルとカウンターの、肩の力を抜いて過ごせるお店です。<br>当日は貸切で、今帰仁の夜をゆっくりお楽しみいただけます。</p>
 <div class="shop">
-  <div class="ph"><i>🍽️</i>店内の写真<br>（お店から提供・サンプル）</div>
-  <div class="ph"><i>🏮</i>外観・入口の写真<br>（お店から提供・サンプル）</div>
+  <div class="ph photo"><img src="img/shop_inside.jpg" alt="Hachi〇 の店内。木のテーブルとカウンター" loading="lazy"></div>
+  <div class="ph photo"><img src="img/shop_outside.jpg" alt="夜の Hachi〇 の入口" loading="lazy"></div>
 </div>
-<p style="text-align:center;font-size:.85rem;color:var(--muted)"><span class="tbd">【要確認】お店の紹介文・写真の掲載の了解</span></p>
+<p style="text-align:center;font-size:.85rem;color:var(--muted)">写真：Hachi〇（お店の Instagram より）</p>
 
-<h2>当日の楽しみ方（案）</h2>
+<h2>当日の楽しみ方</h2>
 <ul class="flow">
-  <li><b>今帰仁の食材を味わう</b>料理とドリンクを楽しみながら、気軽に立ち寄れます。</li>
-  <li><b>今帰仁のおみやげを見る・買う</b>お店の一角に、今帰仁の特産品を並べます。気に入ったものはその場でお買い求めいただけます。<span class="tbd">【要確認】品目・出す人・売り方（お店と相談）</span></li>
-  <li><b>今帰仁の話を聞く</b>今帰仁にくわしい人が、村の見どころや暮らしを短くお話しします。<span class="tbd">【要確認】話す人・トークの有無</span></li>
+  <li><b>今帰仁の食材を味わう</b>料理とドリンクを楽しみながら、ゆっくりお過ごしください。</li>
+  <li><b>ちょっとしたサプライズも？</b>今帰仁から、ささやかなお楽しみが届くかもしれません。当日をお楽しみに。</li>
+  <li><b>今帰仁の人と、ディープな話を</b>村役場の人や今帰仁に暮らす人も参加します。ガイドブックには載らない今帰仁の話を、気軽にどうぞ。</li>
   <li><b>人とつながる</b>今帰仁にゆかりのある方、これから関わってみたい方と、ゆっくりお話しできます。</li>
-  <li><b>今帰仁を旅するヒント</b>おすすめのスポットや、旅の組み立て方をご紹介します。ちょうどこの時期は、今帰仁城跡の「今帰仁グスク桜まつり」（例年1月下旬〜2月上旬）。全国でも珍しい冬の桜を見に、今帰仁へ。<span class="tbd">【要確認】2027年の日程</span><span class="tbd">【要確認】旅行の割引制度などを紹介するか</span></li>
+  <li><b>1月の今帰仁では</b>世界遺産の城跡には、ひと足早い寒緋桜。1月30日から桜まつりです。人の少ない冬の古宇利の海、さとうきびの刈り入れも始まります。東京で、ひと足早い今帰仁の春を。次の旅は、北へ。</li>
 </ul>
 
 <section class="about">
@@ -172,13 +167,13 @@ footer{margin:56px 0 40px;text-align:center;color:var(--muted);font-size:.82rem;
   <h2>参加の申し込み</h2>
   <p>準備の都合上、<b>事前のご予約</b>をお願いしています。<b>1月15日（金）まで</b>に、下のボタンからお申し込みください。</p>
   <a class="btn" href="https://forms.gle/mnrDa7X7zUgJyMa36" target="_blank" rel="noopener">予約フォームを開く</a>
-  <small>お名前・人数・連絡先・食べ物のアレルギーをお聞きします。<br>いただいた情報は、この催しのご案内以外には使いません。<span class="tbd">【要確認】個人情報の文言</span></small>
+  <small>お名前・人数・連絡先・食べ物のアレルギーをお聞きします。<br>いただいた情報は、この催しのご案内以外には使いません。</small>
 </section>
 
-<p class="contact">お問い合わせ：今帰仁ナイト実行委員会（仮）　<span class="tbd">【要確認】連絡先（フォームまたはメール）</span></p>
+<p class="contact">お問い合わせ：今帰仁ナイト実行委員会（仮）　<a href="https://forms.gle/Gdo88NjVT1RsXMAy9" target="_blank" rel="noopener">お問い合わせフォーム</a></p>
 
 </main>
 
-<footer>今帰仁ナイト実行委員会（仮）<br>（試作・確認用）</footer>
+<footer>今帰仁ナイト実行委員会（仮）</footer>
 </body>
 </html>
